@@ -1,0 +1,2 @@
+# tujuh-pilar-sarana
+Properti
